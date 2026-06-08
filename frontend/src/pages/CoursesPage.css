@@ -1,0 +1,12 @@
+.courses-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 40px 0 28px;
+  flex-wrap: wrap;
+}
+.search-input {
+  max-width: 280px;
+  margin-top: 4px;
+}
